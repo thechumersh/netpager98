@@ -1,0 +1,7 @@
+{
+  "name": "NetPager 98",
+  "description": "A fully functional, Windows 9x style instant messaging application featuring user profiles, rooms, voice chat, and desktop customization.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

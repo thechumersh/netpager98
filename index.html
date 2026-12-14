@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NetPager 98</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+      
+      body {
+        background-color: #008080; /* Classic Windows Teal */
+        font-family: 'Tahoma', 'Verdana', sans-serif;
+        overflow: hidden;
+      }
+      
+      /* Scrollbar retro styling */
+      ::-webkit-scrollbar {
+        width: 16px;
+        background: #dfdfdf;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #c0c0c0;
+        border: 2px solid;
+        border-color: #ffffff #808080 #808080 #ffffff;
+      }
+      ::-webkit-scrollbar-button {
+        background: #c0c0c0;
+        border: 2px solid;
+        border-color: #ffffff #808080 #808080 #ffffff;
+        height: 16px;
+      }
+      
+      .win9x-cursor {
+        cursor: default;
+      }
+      .win9x-pointer {
+        cursor: pointer;
+      }
+      .win9x-text {
+        cursor: text;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "url": "https://esm.sh/url@^0.11.4",
+    "socket.io": "https://esm.sh/socket.io@^4.8.3",
+    "http": "https://esm.sh/http@^0.0.1-security",
+    "vite": "https://esm.sh/vite@^7.3.0",
+    "fs": "https://esm.sh/fs@^0.0.1-security",
+    "path": "https://esm.sh/path@^0.12.7",
+    "socket.io-client": "https://esm.sh/socket.io-client@^4.8.3",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "express": "https://esm.sh/express@^5.2.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2",
+    "cors": "https://esm.sh/cors@^2.8.5"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
